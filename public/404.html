@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Redirecting…</title>
+    <script>
+      // GitHub Pages serves this file for any unknown path. Remember where the
+      // visitor wanted to go, then send them to the app shell so React Router
+      // can take over (there is no server-side rewrite on GitHub Pages).
+      (function () {
+        var BASE = '/Morrow-website/';
+        var target = location.pathname + location.search + location.hash;
+        try {
+          if (target.indexOf(BASE) === 0) sessionStorage.setItem('morrow-spa-path', target);
+        } catch (e) {}
+        location.replace(BASE);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
